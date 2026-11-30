@@ -82,6 +82,21 @@
       "path": "wiki/concepts/spontaneous-regression.md"
     },
     {
+      "id": "stress-cortisol-and-cancer-biology",
+      "title": "Stress, cortisol and cancer biology",
+      "type": "concept",
+      "evidence_level": null,
+      "tags": [
+        "stress",
+        "cortisol",
+        "hpa-axis",
+        "psychoneuroimmunology",
+        "mechanism"
+      ],
+      "cultures": [],
+      "path": "wiki/concepts/stress-cortisol-and-cancer-biology.md"
+    },
+    {
       "id": "case-choe-2022",
       "title": "Case – mCRPC regression after sepsis (Choe 2022)",
       "type": "evidence",
@@ -112,6 +127,55 @@
         "Japan"
       ],
       "path": "wiki/evidence/case-katano-2022.md"
+    },
+    {
+      "id": "flaherty-2025-cortisol-brca-dna-damage",
+      "title": "Flaherty et al. 2025 – cortisol, DNA damage and cancer risk in BRCA1/2 carriers",
+      "type": "evidence",
+      "evidence_level": "C",
+      "tags": [
+        "cortisol",
+        "dna-damage",
+        "brca",
+        "mechanism"
+      ],
+      "cultures": [
+        "UK"
+      ],
+      "path": "wiki/evidence/flaherty-2025-cortisol-brca-dna-damage.md"
+    },
+    {
+      "id": "heckmann-2026-glucocorticoid-receptor-prostate",
+      "title": "Heckmann et al. 2026 – glucocorticoid receptor expression and prostate cancer aggressiveness",
+      "type": "evidence",
+      "evidence_level": "B",
+      "tags": [
+        "prostate",
+        "cortisol",
+        "glucocorticoid-receptor",
+        "tissue",
+        "confounder"
+      ],
+      "cultures": [
+        "Germany"
+      ],
+      "path": "wiki/evidence/heckmann-2026-glucocorticoid-receptor-prostate.md"
+    },
+    {
+      "id": "higgins-2026-activity-grade-reclassification",
+      "title": "Higgins et al. 2026 – physical activity and grade reclassification on active surveillance",
+      "type": "evidence",
+      "evidence_level": "B",
+      "tags": [
+        "prostate",
+        "exercise",
+        "active-surveillance",
+        "cohort"
+      ],
+      "cultures": [
+        "USA"
+      ],
+      "path": "wiki/evidence/higgins-2026-activity-grade-reclassification.md"
     },
     {
       "id": "kaptchuk-2010-open-label-placebo",
@@ -192,7 +256,7 @@
     },
     {
       "id": "overview",
-      "title": "Overview – what FoRC knows (as of 30 Nov 2026)",
+      "title": "Overview – what FoRC knows (as of 30 Nov 2026, week 2)",
       "type": "concept",
       "evidence_level": null,
       "tags": [
@@ -376,12 +440,27 @@
     },
     {
       "source": "prostate-cancer",
+      "target": "stress-cortisol-and-cancer-biology",
+      "type": "relevant_to"
+    },
+    {
+      "source": "prostate-cancer",
       "target": "case-choe-2022",
       "type": "links_to"
     },
     {
       "source": "prostate-cancer",
       "target": "case-katano-2022",
+      "type": "links_to"
+    },
+    {
+      "source": "prostate-cancer",
+      "target": "heckmann-2026-glucocorticoid-receptor-prostate",
+      "type": "links_to"
+    },
+    {
+      "source": "prostate-cancer",
+      "target": "higgins-2026-activity-grade-reclassification",
       "type": "links_to"
     },
     {
@@ -431,7 +510,17 @@
     },
     {
       "source": "radical-remission-nine-factors",
+      "target": "higgins-2026-activity-grade-reclassification",
+      "type": "links_to"
+    },
+    {
+      "source": "radical-remission-nine-factors",
       "target": "ornish-2005-lifestyle-rct",
+      "type": "links_to"
+    },
+    {
+      "source": "radical-remission-nine-factors",
+      "target": "stress-cortisol-and-cancer-biology",
       "type": "links_to"
     },
     {
@@ -480,6 +569,46 @@
       "type": "links_to"
     },
     {
+      "source": "stress-cortisol-and-cancer-biology",
+      "target": "prostate-cancer",
+      "type": "mechanism_of"
+    },
+    {
+      "source": "stress-cortisol-and-cancer-biology",
+      "target": "q-does-belief-affect-remission",
+      "type": "relevant_to"
+    },
+    {
+      "source": "stress-cortisol-and-cancer-biology",
+      "target": "radical-remission-nine-factors",
+      "type": "confounds"
+    },
+    {
+      "source": "stress-cortisol-and-cancer-biology",
+      "target": "belief",
+      "type": "part_of"
+    },
+    {
+      "source": "stress-cortisol-and-cancer-biology",
+      "target": "flaherty-2025-cortisol-brca-dna-damage",
+      "type": "links_to"
+    },
+    {
+      "source": "stress-cortisol-and-cancer-biology",
+      "target": "heckmann-2026-glucocorticoid-receptor-prostate",
+      "type": "links_to"
+    },
+    {
+      "source": "stress-cortisol-and-cancer-biology",
+      "target": "higgins-2026-activity-grade-reclassification",
+      "type": "links_to"
+    },
+    {
+      "source": "stress-cortisol-and-cancer-biology",
+      "target": "ornish-2005-lifestyle-rct",
+      "type": "links_to"
+    },
+    {
       "source": "case-choe-2022",
       "target": "spontaneous-regression",
       "type": "example_of"
@@ -503,6 +632,56 @@
       "source": "case-katano-2022",
       "target": "prostate-cancer",
       "type": "relevant_to"
+    },
+    {
+      "source": "flaherty-2025-cortisol-brca-dna-damage",
+      "target": "stress-cortisol-and-cancer-biology",
+      "type": "mechanism_of"
+    },
+    {
+      "source": "flaherty-2025-cortisol-brca-dna-damage",
+      "target": "prostate-cancer",
+      "type": "relevant_to"
+    },
+    {
+      "source": "flaherty-2025-cortisol-brca-dna-damage",
+      "target": "q-does-belief-affect-remission",
+      "type": "links_to"
+    },
+    {
+      "source": "heckmann-2026-glucocorticoid-receptor-prostate",
+      "target": "stress-cortisol-and-cancer-biology",
+      "type": "mechanism_of"
+    },
+    {
+      "source": "heckmann-2026-glucocorticoid-receptor-prostate",
+      "target": "stress-cortisol-and-cancer-biology",
+      "type": "confounds"
+    },
+    {
+      "source": "heckmann-2026-glucocorticoid-receptor-prostate",
+      "target": "prostate-cancer",
+      "type": "relevant_to"
+    },
+    {
+      "source": "higgins-2026-activity-grade-reclassification",
+      "target": "stress-cortisol-and-cancer-biology",
+      "type": "supports"
+    },
+    {
+      "source": "higgins-2026-activity-grade-reclassification",
+      "target": "prostate-cancer",
+      "type": "relevant_to"
+    },
+    {
+      "source": "higgins-2026-activity-grade-reclassification",
+      "target": "radical-remission-nine-factors",
+      "type": "confounds"
+    },
+    {
+      "source": "higgins-2026-activity-grade-reclassification",
+      "target": "ornish-2005-lifestyle-rct",
+      "type": "links_to"
     },
     {
       "source": "kaptchuk-2010-open-label-placebo",
@@ -626,6 +805,11 @@
     },
     {
       "source": "overview",
+      "target": "higgins-2026-activity-grade-reclassification",
+      "type": "links_to"
+    },
+    {
+      "source": "overview",
       "target": "ornish-2005-lifestyle-rct",
       "type": "links_to"
     },
@@ -667,6 +851,11 @@
     {
       "source": "overview",
       "target": "radical-remission-nine-factors",
+      "type": "links_to"
+    },
+    {
+      "source": "overview",
+      "target": "stress-cortisol-and-cancer-biology",
       "type": "links_to"
     },
     {
@@ -717,6 +906,11 @@
     {
       "source": "q-does-belief-affect-remission",
       "target": "spontaneous-regression",
+      "type": "relevant_to"
+    },
+    {
+      "source": "q-does-belief-affect-remission",
+      "target": "stress-cortisol-and-cancer-biology",
       "type": "relevant_to"
     },
     {

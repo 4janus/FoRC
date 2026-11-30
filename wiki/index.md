@@ -11,6 +11,7 @@ Catalogue of every page. The agent keeps this current on every ingest.
 - [[spontaneous-regression]] – definitions, three categories, mechanisms
 - [[overdiagnosis-and-indolent-prostate-cancer]] – the key confounder
 - [[prostate-cancer]] – hub for the main focus
+- [[stress-cortisol-and-cancer-biology]] – HPA-axis/cortisol mechanism, and its limits (new 2026-11-30)
 
 ## Evidence
 - [[radical-remission-nine-factors]] – Turner's nine factors (D)
@@ -21,6 +22,9 @@ Catalogue of every page. The agent keeps this current on every ingest.
 - [[case-katano-2022]] – node recurrence regressing after stopping ADT (C)
 - [[meal-2020-vegetable-diet-rct]] – diet alone, no effect on progression (B)
 - [[kaptchuk-2010-open-label-placebo]] – placebo works without deception (B)
+- [[higgins-2026-activity-grade-reclassification]] – physical activity, less progression on active surveillance (B, new)
+- [[heckmann-2026-glucocorticoid-receptor-prostate]] – tumour cortisol-receptor expression, worse prognosis (B, new)
+- [[flaherty-2025-cortisol-brca-dna-damage]] – cortisol, DNA damage and cancer risk in BRCA carriers (C, new)
 
 ## People
 - [[kelly-turner]]

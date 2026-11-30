@@ -5,6 +5,7 @@ tags: [core-question, belief, placebo]
 relations:
   - relevant_to: belief
   - relevant_to: spontaneous-regression
+  - relevant_to: stress-cortisol-and-cancer-biology
 updated: 2026-11-30
 sources: [raw/2026-11-30_origin-conversation.md]
 ---
@@ -18,7 +19,7 @@ sources: [raw/2026-11-30_origin-conversation.md]
 - **No controlled evidence** that belief alone shrinks tumours. Under-studied rather than disproven.
 
 ## Plausible pathway to test
-belief/expectation → stress physiology (cortisol, sympathetic tone, HRV) → immune function → local tumour immune environment ([[tlo-evanescent-prostate-carcinoma-2017]]).
+belief/expectation → stress physiology (cortisol, sympathetic tone, HRV) → immune function → local tumour immune environment ([[tlo-evanescent-prostate-carcinoma-2017]]). This pathway is now sourced in more detail at [[stress-cortisol-and-cancer-biology]] (2026-11-30 ingest) – chronic stress signalling plausibly *worsens* tumour immunosurveillance and DNA repair, which makes the reverse (belief/stress-reduction helping) biologically plausible but still **untested as a cause of remission**.
 
 ## Sub-questions
 - Can belief be measured comparably across cultures?
