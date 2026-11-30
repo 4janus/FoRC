@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>FoRC knowledge graph</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { --bg:#fbfaf7; --ink:#1d2a33; --muted:#6b7780; --line:#c9ced2; }
+  body { margin:0; font:14px/1.4 system-ui, -apple-system, Segoe UI, sans-serif; background:var(--bg); color:var(--ink); }
+  header { padding:12px 16px; border-bottom:1px solid var(--line); display:flex; gap:16px; align-items:baseline; flex-wrap:wrap; }
+  h1 { font-size:16px; margin:0; }
+  .legend span { margin-right:12px; color:var(--muted); }
+  .dot { display:inline-block; width:10px; height:10px; border-radius:50%; margin-right:4px; vertical-align:middle; }
+  svg { width:100vw; height:calc(100vh - 50px); display:block; }
+  text { font-size:11px; fill:var(--ink); pointer-events:none; }
+  line { stroke:var(--line); }
+  #info { position:fixed; right:12px; bottom:12px; max-width:320px; background:#fff; border:1px solid var(--line); border-radius:8px; padding:10px 12px; display:none; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Factors of Remission of Cancer – knowledge graph</h1>
+  <div class="legend" id="legend"></div>
+</header>
+<svg id="g"></svg>
+<div id="info"></div>
+<script>
+const DATA = /*GRAPH_DATA*/null;
+const COLORS = { concept:"#2f6f8f", evidence:"#c0702f", person:"#6a5a9c", tradition:"#3d8b5a",
+                 question:"#b23a48", cancer:"#1d2a33", missing:"#b8bec3", unknown:"#8a949b" };
+const legend = document.getElementById("legend");
+Object.entries(COLORS).forEach(([k,c]) => legend.insertAdjacentHTML("beforeend",
+  `<span><i class="dot" style="background:${c}"></i>${k}</span>`));
+
+const svg = document.getElementById("g"), NS = "http://www.w3.org/2000/svg";
+const W = () => svg.clientWidth, H = () => svg.clientHeight;
+const nodes = DATA.nodes.map((n,i) => ({...n, x: W()/2 + 200*Math.cos(i), y: H()/2 + 200*Math.sin(i), vx:0, vy:0}));
+const byId = Object.fromEntries(nodes.map(n => [n.id, n]));
+const edges = DATA.edges.filter(e => byId[e.source] && byId[e.target]);
+const deg = {}; edges.forEach(e => { deg[e.source]=(deg[e.source]||0)+1; deg[e.target]=(deg[e.target]||0)+1; });
+
+const eEls = edges.map(e => { const l = document.createElementNS(NS,"line"); l.setAttribute("stroke-width", e.type==="links_to"?0.7:1.6); svg.appendChild(l); return l; });
+const nEls = nodes.map(n => {
+  const g = document.createElementNS(NS,"g"); const c = document.createElementNS(NS,"circle");
+  c.setAttribute("r", 5 + Math.min(10, (deg[n.id]||0))); c.setAttribute("fill", COLORS[n.type]||COLORS.unknown);
+  c.style.cursor = "pointer"; c.addEventListener("click", () => show(n));
+  const t = document.createElementNS(NS,"text"); t.textContent = n.title.length>38 ? n.title.slice(0,36)+"…" : n.title;
+  t.setAttribute("dx", 10); t.setAttribute("dy", 4); g.append(c,t); svg.appendChild(g); return g; });
+
+function show(n) {
+  const info = document.getElementById("info");
+  const rel = edges.filter(e => e.source===n.id || e.target===n.id)
+    .map(e => e.source===n.id ? `→ ${e.type} → ${byId[e.target].title}` : `← ${e.type} ← ${byId[e.source].title}`);
+  info.innerHTML = `<b>${n.title}</b><br><small>${n.type}${n.evidence_level ? " · evidence level "+n.evidence_level : ""}${n.path ? " · "+n.path : ""}</small><ul style="padding-left:16px;margin:6px 0">${rel.map(r=>`<li>${r}</li>`).join("")}</ul>`;
+  info.style.display = "block";
+}
+
+let drag = null;
+svg.addEventListener("mousedown", ev => { const t = ev.target.closest("g"); if (t) drag = nodes[nEls.indexOf(t)]; });
+window.addEventListener("mousemove", ev => { if (drag) { const r = svg.getBoundingClientRect(); drag.x = ev.clientX-r.left; drag.y = ev.clientY-r.top; drag.vx = drag.vy = 0; } });
+window.addEventListener("mouseup", () => drag = null);
+
+function tick() {
+  for (const a of nodes) for (const b of nodes) if (a !== b) {
+    let dx = a.x-b.x, dy = a.y-b.y, d2 = dx*dx+dy*dy+0.01; const f = 7000/d2; a.vx += dx*f/Math.sqrt(d2); a.vy += dy*f/Math.sqrt(d2); }
+  for (const e of edges) { const a = byId[e.source], b = byId[e.target]; const dx = b.x-a.x, dy = b.y-a.y, d = Math.sqrt(dx*dx+dy*dy)+0.01, f = (d-170)*0.006;
+    a.vx += dx/d*f; a.vy += dy/d*f; b.vx -= dx/d*f; b.vy -= dy/d*f; }
+  for (const n of nodes) { if (n === drag) continue; n.vx += (W()/2-n.x)*0.002; n.vy += (H()/2-n.y)*0.002;
+    n.vx *= 0.82; n.vy *= 0.82; n.x += n.vx; n.y += n.vy; }
+  edges.forEach((e,i) => { const a = byId[e.source], b = byId[e.target];
+    eEls[i].setAttribute("x1",a.x); eEls[i].setAttribute("y1",a.y); eEls[i].setAttribute("x2",b.x); eEls[i].setAttribute("y2",b.y); });
+  nodes.forEach((n,i) => nEls[i].setAttribute("transform", `translate(${n.x},${n.y})`));
+  requestAnimationFrame(tick);
+}
+tick();
+</script>
+</body>
+</html>

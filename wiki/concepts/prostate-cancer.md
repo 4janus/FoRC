@@ -1,0 +1,26 @@
+---
+type: cancer
+title: Prostate cancer (main focus)
+tags: [prostate, tinap]
+relations:
+  - relevant_to: spontaneous-regression
+updated: 2026-11-30
+sources: [raw/2026-11-30_pubmed-seed.md]
+---
+
+# Prostate cancer – FoRC's main focus
+
+TINAP's home disease. Hub page for everything prostate-specific.
+
+## What we know so far about unexpected remission in prostate cancer
+- PubMed finds ~163 records for "spontaneous regression prostate cancer" (30 Nov 2026) – few true cases.
+- Immune-mediated regression documented in tissue: [[tlo-evanescent-prostate-carcinoma-2017]] (Level C).
+- Metastatic castration-resistant disease regressing after sepsis: [[case-choe-2022]] (Level C).
+- Lymph-node recurrence regressing after stopping hormone therapy, 8+ years stable: [[case-katano-2022]] (Level C).
+- Intensive lifestyle change slowing early disease: [[ornish-2005-lifestyle-rct]] (Level B), with gene-expression changes: [[ornish-2008-gene-expression]] (Level C). Diet alone did not slow progression in a larger trial: [[meal-2020-vegetable-diet-rct]] (Level B).
+
+## Key confounder
+[[overdiagnosis-and-indolent-prostate-cancer]].
+
+## Link to TINAP
+TINAP's RCA framework sees cancer as failed tissue repair. Regression may be what restored repair looks like – [[q-remission-as-restored-repair]].
