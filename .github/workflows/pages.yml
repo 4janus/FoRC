@@ -28,6 +28,7 @@ jobs:
           cp graph/graph.html _site/graph/index.html
           cp graph/graph.json _site/graph/graph.json
           if [ -d blog/published ]; then cp -r blog/published _site/blog; fi
+          python3 ops/render_blog.py
           touch _site/.nojekyll
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
