@@ -1,5 +1,21 @@
 # FoRC wiki – change log (append only)
 
+## 2026-12-07 – Weekly cycle #3 (backlog topic #5: spontaneous regression in neuroblastoma, melanoma, kidney cancer)
+- Run note: scheduled run fired Sun 6 Dec but the project folder was not connected; searches were done then and the cycle was completed on 7 Dec after Christian granted folder access.
+- Ingest: raw/2026-12-07_weekly-ingest.md. 5 new-this-week sources (Liu & Hu 2026, Brenner 2026, Yagyu/JN-L-16 2026, CAESAR/Liu 2026, Gregg 2026), 8 backlog-#5 sources (Brodeur 2018, Kalialis 2009, Dickerson 2015, Yang 2018, Kumar 2010, Challis & Stam 1990, Chodorowski 2007, Kucerova 2016), 2 sources resolving open *(unverified)* items (Levine 1978, de la Fuente-Fernández 2001). Screened-out items listed in the raw file. MeSH "Neoplasm Regression, Spontaneous" returned 0 new records (indexing lag); medRxiv nothing relevant.
+- Compile: new concept page [[spontaneous-regression-across-cancers]]; new evidence pages [[caesar-2026-posttraumatic-growth-mortality]] (B), [[gregg-2026-caffeine-active-surveillance]] (B), [[case-brenner-2026-lymphoma-regression-after-biopsy]] (C), [[jn-l-16-2026-neuroblastoma-surveillance]] (C), [[liu-hu-2026-hcc-tolerance-threshold]] (E). Updated [[spontaneous-regression]], [[placebo-and-nocebo]], [[q-does-belief-affect-remission]], [[radical-remission-nine-factors]], [[prostate-cancer]], [[overview]], `index.md`.
+- Graph: rebuilt – 32 nodes, 164 edges. Missing: `india` (unchanged). Orphans: none.
+- Lint findings:
+  - Resolved *(unverified)*: endorphin mechanism (Levine 1978) and placebo dopamine in Parkinson's (de la Fuente-Fernández 2001) – now sourced on [[placebo-and-nocebo]].
+  - Still *(unverified)*: Everson & Cole incidence figure (book not in PubMed; Challis & Stam 1990 confirms the case compilation but not the rate) – flagged on [[spontaneous-regression]] and [[spontaneous-regression-across-cancers]]. Danish registry access procedure – still marked "procedure to verify" on [[q-study-design]].
+  - Second-hand figures: the HCC 0.4–1% regression rate and immunotherapy response figures on [[liu-hu-2026-hcc-tolerance-threshold]] are cited by a review; primary sources added to "To ingest next".
+  - Missing `## Sources` sections fixed on [[prostate-cancer]], [[q-does-belief-affect-remission]], [[q-study-design]], [[q-how-cultures-support-healing]], [[q-remission-as-restored-repair]] (built from their frontmatter).
+  - Unsourced detail: [[kelly-turner]] biography and fieldwork numbers rest only on the origin conversation – should be checked against her 2010 dissertation (already on the ingest list).
+  - Contradictions: none found. One deliberate tension recorded: [[caesar-2026-posttraumatic-growth-mortality]] `contradicts` [[radical-remission-nine-factors]] only in the causal reading of factors 6/9; explained on both pages.
+  - Missing node `india` still open (Phase-0 cross-cultural mapping).
+- Backlog rotation: #5 used this week. Next: #4 (active surveillance cohorts) or #6 (healing traditions) – #6 would also start the `india` page.
+- Blog: drafted "Does growing through cancer help you live longer?". On Christian's instruction (7 Dec), both it and the founding post "Why we study the cancers that go away" were dated 7 Dec, marked reviewed by Christian Liisberg, moved to blog/published/ and pushed.
+
 ## 2026-11-30 – Weekly cycle #2 (backlog topic #3: stress, cortisol and prostate cancer biology)
 - Ingest: raw/2026-11-30_weekly-ingest.md. 4 sources added (Kang 2026 review, Flaherty 2025, Heckmann 2026, Higgins 2026); 4 more screened and explicitly excluded with reasons (see raw file) to keep the trail honest.
 - Compile: new concept page [[stress-cortisol-and-cancer-biology]]; new evidence pages [[higgins-2026-activity-grade-reclassification]] (B), [[heckmann-2026-glucocorticoid-receptor-prostate]] (B), [[flaherty-2025-cortisol-brca-dna-damage]] (C). Updated [[prostate-cancer]], [[q-does-belief-affect-remission]], [[radical-remission-nine-factors]], [[overview]], `index.md`.

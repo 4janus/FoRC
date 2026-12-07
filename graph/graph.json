@@ -69,6 +69,23 @@
       "path": "wiki/concepts/radical-remission-nine-factors.md"
     },
     {
+      "id": "spontaneous-regression-across-cancers",
+      "title": "Spontaneous regression across cancers – what other tumours teach about prostate",
+      "type": "concept",
+      "evidence_level": null,
+      "tags": [
+        "regression",
+        "neuroblastoma",
+        "melanoma",
+        "kidney",
+        "lymphoma",
+        "liver",
+        "comparative"
+      ],
+      "cultures": [],
+      "path": "wiki/concepts/spontaneous-regression-across-cancers.md"
+    },
+    {
       "id": "spontaneous-regression",
       "title": "Spontaneous regression / radical remission of cancer",
       "type": "concept",
@@ -95,6 +112,39 @@
       ],
       "cultures": [],
       "path": "wiki/concepts/stress-cortisol-and-cancer-biology.md"
+    },
+    {
+      "id": "caesar-2026-posttraumatic-growth-mortality",
+      "title": "CAESAR 2026 – benefit finding, posttraumatic growth and survival",
+      "type": "evidence",
+      "evidence_level": "B",
+      "tags": [
+        "psychosocial",
+        "survivorship",
+        "cohort",
+        "prostate",
+        "belief"
+      ],
+      "cultures": [
+        "Germany"
+      ],
+      "path": "wiki/evidence/caesar-2026-posttraumatic-growth-mortality.md"
+    },
+    {
+      "id": "case-brenner-2026-lymphoma-regression-after-biopsy",
+      "title": "Case – epiglottic lymphoma regressing after biopsy, no treatment (Brenner 2026)",
+      "type": "evidence",
+      "evidence_level": "C",
+      "tags": [
+        "case-report",
+        "lymphoma",
+        "biopsy-triggered",
+        "untreated"
+      ],
+      "cultures": [
+        "USA"
+      ],
+      "path": "wiki/evidence/case-brenner-2026-lymphoma-regression-after-biopsy.md"
     },
     {
       "id": "case-choe-2022",
@@ -145,6 +195,23 @@
       "path": "wiki/evidence/flaherty-2025-cortisol-brca-dna-damage.md"
     },
     {
+      "id": "gregg-2026-caffeine-active-surveillance",
+      "title": "Gregg et al. 2026 – caffeine metabolites and upgrading on active surveillance",
+      "type": "evidence",
+      "evidence_level": "B",
+      "tags": [
+        "prostate",
+        "diet",
+        "active-surveillance",
+        "cohort",
+        "biomarkers"
+      ],
+      "cultures": [
+        "USA"
+      ],
+      "path": "wiki/evidence/gregg-2026-caffeine-active-surveillance.md"
+    },
+    {
       "id": "heckmann-2026-glucocorticoid-receptor-prostate",
       "title": "Heckmann et al. 2026 – glucocorticoid receptor expression and prostate cancer aggressiveness",
       "type": "evidence",
@@ -178,6 +245,22 @@
       "path": "wiki/evidence/higgins-2026-activity-grade-reclassification.md"
     },
     {
+      "id": "jn-l-16-2026-neuroblastoma-surveillance",
+      "title": "JN-L-16 2026 – active surveillance of infant neuroblastoma guided by liquid biopsy",
+      "type": "evidence",
+      "evidence_level": "C",
+      "tags": [
+        "neuroblastoma",
+        "paediatric",
+        "active-surveillance",
+        "regression"
+      ],
+      "cultures": [
+        "Japan"
+      ],
+      "path": "wiki/evidence/jn-l-16-2026-neuroblastoma-surveillance.md"
+    },
+    {
       "id": "kaptchuk-2010-open-label-placebo",
       "title": "Kaptchuk 2010 – open-label placebo in IBS (RCT)",
       "type": "evidence",
@@ -192,6 +275,20 @@
         "USA"
       ],
       "path": "wiki/evidence/kaptchuk-2010-open-label-placebo.md"
+    },
+    {
+      "id": "liu-hu-2026-hcc-tolerance-threshold",
+      "title": "Liu & Hu 2026 – exceptional remission and the hepatic tolerance threshold (hypothesis)",
+      "type": "evidence",
+      "evidence_level": "E",
+      "tags": [
+        "liver",
+        "immune",
+        "exceptional-responders",
+        "hypothesis"
+      ],
+      "cultures": [],
+      "path": "wiki/evidence/liu-hu-2026-hcc-tolerance-threshold.md"
     },
     {
       "id": "meal-2020-vegetable-diet-rct",
@@ -256,7 +353,7 @@
     },
     {
       "id": "overview",
-      "title": "Overview – what FoRC knows (as of 30 Nov 2026, week 2)",
+      "title": "Overview – what FoRC knows (as of 7 Dec 2026, week 3)",
       "type": "concept",
       "evidence_level": null,
       "tags": [
@@ -445,12 +542,22 @@
     },
     {
       "source": "prostate-cancer",
+      "target": "caesar-2026-posttraumatic-growth-mortality",
+      "type": "links_to"
+    },
+    {
+      "source": "prostate-cancer",
       "target": "case-choe-2022",
       "type": "links_to"
     },
     {
       "source": "prostate-cancer",
       "target": "case-katano-2022",
+      "type": "links_to"
+    },
+    {
+      "source": "prostate-cancer",
+      "target": "gregg-2026-caffeine-active-surveillance",
       "type": "links_to"
     },
     {
@@ -490,6 +597,11 @@
     },
     {
       "source": "prostate-cancer",
+      "target": "spontaneous-regression-across-cancers",
+      "type": "links_to"
+    },
+    {
+      "source": "prostate-cancer",
       "target": "tlo-evanescent-prostate-carcinoma-2017",
       "type": "links_to"
     },
@@ -510,6 +622,11 @@
     },
     {
       "source": "radical-remission-nine-factors",
+      "target": "caesar-2026-posttraumatic-growth-mortality",
+      "type": "links_to"
+    },
+    {
+      "source": "radical-remission-nine-factors",
       "target": "higgins-2026-activity-grade-reclassification",
       "type": "links_to"
     },
@@ -521,6 +638,56 @@
     {
       "source": "radical-remission-nine-factors",
       "target": "stress-cortisol-and-cancer-biology",
+      "type": "links_to"
+    },
+    {
+      "source": "spontaneous-regression-across-cancers",
+      "target": "spontaneous-regression",
+      "type": "part_of"
+    },
+    {
+      "source": "spontaneous-regression-across-cancers",
+      "target": "prostate-cancer",
+      "type": "relevant_to"
+    },
+    {
+      "source": "spontaneous-regression-across-cancers",
+      "target": "q-study-design",
+      "type": "relevant_to"
+    },
+    {
+      "source": "spontaneous-regression-across-cancers",
+      "target": "case-brenner-2026-lymphoma-regression-after-biopsy",
+      "type": "links_to"
+    },
+    {
+      "source": "spontaneous-regression-across-cancers",
+      "target": "case-choe-2022",
+      "type": "links_to"
+    },
+    {
+      "source": "spontaneous-regression-across-cancers",
+      "target": "case-katano-2022",
+      "type": "links_to"
+    },
+    {
+      "source": "spontaneous-regression-across-cancers",
+      "target": "jn-l-16-2026-neuroblastoma-surveillance",
+      "type": "links_to"
+    },
+    {
+      "source": "spontaneous-regression-across-cancers",
+      "target": "liu-hu-2026-hcc-tolerance-threshold",
+      "type": "links_to"
+    },
+    {
+      "source": "spontaneous-regression-across-cancers",
+      "target": "overdiagnosis-and-indolent-prostate-cancer",
+      "type": "links_to"
+    },
+    {
+      "source": "spontaneous-regression-across-cancers",
+      "target": "tlo-evanescent-prostate-carcinoma-2017",
       "type": "links_to"
     },
     {
@@ -540,12 +707,22 @@
     },
     {
       "source": "spontaneous-regression",
+      "target": "caesar-2026-posttraumatic-growth-mortality",
+      "type": "links_to"
+    },
+    {
+      "source": "spontaneous-regression",
       "target": "case-choe-2022",
       "type": "links_to"
     },
     {
       "source": "spontaneous-regression",
       "target": "case-katano-2022",
+      "type": "links_to"
+    },
+    {
+      "source": "spontaneous-regression",
+      "target": "liu-hu-2026-hcc-tolerance-threshold",
       "type": "links_to"
     },
     {
@@ -561,6 +738,11 @@
     {
       "source": "spontaneous-regression",
       "target": "radical-remission-nine-factors",
+      "type": "links_to"
+    },
+    {
+      "source": "spontaneous-regression",
+      "target": "spontaneous-regression-across-cancers",
       "type": "links_to"
     },
     {
@@ -609,6 +791,31 @@
       "type": "links_to"
     },
     {
+      "source": "caesar-2026-posttraumatic-growth-mortality",
+      "target": "q-does-belief-affect-remission",
+      "type": "tests"
+    },
+    {
+      "source": "caesar-2026-posttraumatic-growth-mortality",
+      "target": "radical-remission-nine-factors",
+      "type": "contradicts"
+    },
+    {
+      "source": "caesar-2026-posttraumatic-growth-mortality",
+      "target": "prostate-cancer",
+      "type": "relevant_to"
+    },
+    {
+      "source": "case-brenner-2026-lymphoma-regression-after-biopsy",
+      "target": "spontaneous-regression",
+      "type": "example_of"
+    },
+    {
+      "source": "case-brenner-2026-lymphoma-regression-after-biopsy",
+      "target": "spontaneous-regression-across-cancers",
+      "type": "example_of"
+    },
+    {
       "source": "case-choe-2022",
       "target": "spontaneous-regression",
       "type": "example_of"
@@ -649,6 +856,26 @@
       "type": "links_to"
     },
     {
+      "source": "gregg-2026-caffeine-active-surveillance",
+      "target": "prostate-cancer",
+      "type": "relevant_to"
+    },
+    {
+      "source": "gregg-2026-caffeine-active-surveillance",
+      "target": "overdiagnosis-and-indolent-prostate-cancer",
+      "type": "relevant_to"
+    },
+    {
+      "source": "gregg-2026-caffeine-active-surveillance",
+      "target": "higgins-2026-activity-grade-reclassification",
+      "type": "links_to"
+    },
+    {
+      "source": "gregg-2026-caffeine-active-surveillance",
+      "target": "meal-2020-vegetable-diet-rct",
+      "type": "links_to"
+    },
+    {
       "source": "heckmann-2026-glucocorticoid-receptor-prostate",
       "target": "stress-cortisol-and-cancer-biology",
       "type": "mechanism_of"
@@ -684,6 +911,16 @@
       "type": "links_to"
     },
     {
+      "source": "jn-l-16-2026-neuroblastoma-surveillance",
+      "target": "spontaneous-regression-across-cancers",
+      "type": "example_of"
+    },
+    {
+      "source": "jn-l-16-2026-neuroblastoma-surveillance",
+      "target": "overdiagnosis-and-indolent-prostate-cancer",
+      "type": "relevant_to"
+    },
+    {
       "source": "kaptchuk-2010-open-label-placebo",
       "target": "placebo-and-nocebo",
       "type": "supports"
@@ -697,6 +934,21 @@
       "source": "kaptchuk-2010-open-label-placebo",
       "target": "vedic-yagya",
       "type": "links_to"
+    },
+    {
+      "source": "liu-hu-2026-hcc-tolerance-threshold",
+      "target": "spontaneous-regression",
+      "type": "mechanism_of"
+    },
+    {
+      "source": "liu-hu-2026-hcc-tolerance-threshold",
+      "target": "q-remission-as-restored-repair",
+      "type": "relevant_to"
+    },
+    {
+      "source": "liu-hu-2026-hcc-tolerance-threshold",
+      "target": "spontaneous-regression-across-cancers",
+      "type": "part_of"
     },
     {
       "source": "meal-2020-vegetable-diet-rct",
@@ -800,6 +1052,11 @@
     },
     {
       "source": "overview",
+      "target": "caesar-2026-posttraumatic-growth-mortality",
+      "type": "links_to"
+    },
+    {
+      "source": "overview",
       "target": "case-choe-2022",
       "type": "links_to"
     },
@@ -851,6 +1108,11 @@
     {
       "source": "overview",
       "target": "radical-remission-nine-factors",
+      "type": "links_to"
+    },
+    {
+      "source": "overview",
+      "target": "spontaneous-regression-across-cancers",
       "type": "links_to"
     },
     {
@@ -912,6 +1174,11 @@
       "source": "q-does-belief-affect-remission",
       "target": "stress-cortisol-and-cancer-biology",
       "type": "relevant_to"
+    },
+    {
+      "source": "q-does-belief-affect-remission",
+      "target": "caesar-2026-posttraumatic-growth-mortality",
+      "type": "links_to"
     },
     {
       "source": "q-does-belief-affect-remission",

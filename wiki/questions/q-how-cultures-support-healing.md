@@ -23,3 +23,6 @@ Describe, on their own terms, how different healing systems explain cancer and r
 Ethnographic interviews with insider co-researchers; emic and etic descriptions on every [[vedic-yagya]]-type tradition page; comparison of shared ingredients (community, meaning, ritual repetition, diet, hope).
 
 Link back to [[q-does-belief-affect-remission]].
+
+## Sources
+- raw/2026-11-30_origin-conversation.md

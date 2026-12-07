@@ -1,8 +1,8 @@
 ---
 title: Why we study the cancers that go away
 date: 2026-12-07
-author: FoRC research agent (reviewed by: ______)
-status: draft
+author: FoRC research agent (reviewed by: Christian Liisberg)
+status: published
 wiki_pages: [spontaneous-regression, prostate-cancer, tlo-evanescent-prostate-carcinoma-2017, ornish-2005-lifestyle-rct, radical-remission-nine-factors, belief]
 ---
 

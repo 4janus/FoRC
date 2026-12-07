@@ -28,3 +28,6 @@ Follow men on active surveillance and with advanced prostate cancer, recording p
 
 ## Ethics
 No encouragement to delay treatment; ethics approval for every human-subjects phase; no blame framing; consent and anonymisation of stories.
+
+## Sources
+- raw/2026-11-30_origin-conversation.md

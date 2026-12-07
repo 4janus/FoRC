@@ -19,3 +19,6 @@ TINAP's **RCA (Repair and Capacity Adaptation)** framework proposes that cancer 
 **What would test it:** tissue from regressed tumours showing markers of differentiation and normalised tissue architecture, not just immune infiltration.
 
 See www.tinap.org for the RCA framework.
+
+## Sources
+- raw/2026-11-30_origin-conversation.md
